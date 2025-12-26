@@ -1,0 +1,7 @@
+# Terraform files
+.terraform/
+terraform.exe
+*.tfstate
+*.tfstate.*
+*.tfvars
+.DS_Store
